@@ -25,7 +25,7 @@ The brief's 30% click-to-book target is a goal, not a measured baseline or promi
 The current JavaScript emits cta_click to window.dataLayer. Other events are planned, not implemented.
 
 ## CTA locations
-announcement, nav, hero-primary, hero-secondary, roles, process, faq-contact, final, footer.
+announcement, nav, hero-primary, hero-secondary, roles, pricing-entry, pricing-mid, pricing-expert, process, faq-contact, final, footer.
 
 ## Setup checklist
 1. Confirm production domain and analytics owner.
