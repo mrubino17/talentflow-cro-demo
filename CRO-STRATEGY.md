@@ -26,6 +26,9 @@ Public proof points represented in this concept: interviews with pre-selected ca
 7. FAQs: timing, roles, management, pricing, and replacement.
 8. Final CTA: repeat the booking action after objections have been addressed.
 
+## Offer clarity and commercial terms
+Published pricing is represented as three experience tiers: Entry $7–10/hour, Mid $11–15/hour, and Expert $16+/hour. The public site also states a 20-hour/week minimum, bi-weekly billing based on hours worked, and no recruitment or setup fees. These terms should be reconfirmed with Talent Global before production.
+
 ## CRO hypotheses
 | Hypothesis | Change | Expected signal |
 |---|---|---|
