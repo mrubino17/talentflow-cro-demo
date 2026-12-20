@@ -29,3 +29,5 @@
 .process-line{grid-template-columns:repeat(5,1fr);gap:18px}
 @media(max-width:900px){.pricing-grid{grid-template-columns:repeat(2,1fr)}.price-card:last-child{grid-column:1/-1}.process-line{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.pricing-grid{grid-template-columns:1fr}.price-card:last-child{grid-column:auto}.process-line{grid-template-columns:repeat(2,1fr)}.pricing-note{flex-direction:column;gap:5px}}
+
+@media(max-width:380px){.process-line{grid-template-columns:1fr}.pricing-note{padding:16px}}
