@@ -26,6 +26,16 @@ Open index.html in a browser or serve the folder with any static HTTP server.
 ## GitHub Pages
 Open Settings → Pages, select Deploy from a branch, choose main and / (root), then save.
 
+## Pricing represented in the prototype
+- Entry: $7–10/hour
+- Mid level: $11–15/hour
+- Expert: $16+/hour
+- Minimum commitment: 20 hours/week
+- Bi-weekly billing based on hours worked
+- No recruitment or setup fees
+
+Confirm current rates and terms with Talent Global before production.
+
 ## Tracking
 Booking links use Talent Global's public Calendly page. CTA clicks push a cta_click event to window.dataLayer. Connect GTM/GA4 after the production measurement ID and consent requirements are confirmed.
 
