@@ -15,6 +15,11 @@ Why Talent Global · Talent roles · How it works · FAQs · Book a discovery ca
 6. **Process transparency:** the flow retains discovery, sourcing, screening, interview, and onboarding concepts from the public website.
 7. **FAQ as objection handling:** timing, role coverage, management responsibilities, pricing, and replacement.
 
+## Commercial clarity
+A dedicated pricing section presents the three published experience tiers and explains the 20-hour weekly minimum and bi-weekly billing. This gives visitors a meaningful price anchor while directing them to a discovery call for role-specific fit and confirmation of terms.
+
+The hiring process follows the five public stages: book a discovery call, define the role, source and evaluate candidates, interview candidates, and onboard the selected professional.
+
 ## Responsive behavior
 Desktop: split hero, horizontal navigation, four-column proof and process layouts.
 Tablet: flexible columns and compact spacing.
